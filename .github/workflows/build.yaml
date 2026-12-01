@@ -71,7 +71,7 @@ jobs:
       - name: Check out repo
         uses: actions/checkout@v6
       - name: Set up Go ${{ env.GOVER }}
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           go-version: ${{ env.GOVER }}
       - name: Get Go Cache path
